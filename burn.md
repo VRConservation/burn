@@ -2,8 +2,8 @@
 title: Suppression to Stewardship
 subject: Wildfire
 subtitle: Smokey the Bear and solutions to wildfire
-short_title: Burn vs. Supression
-date:
+short_title: Burn vs. Suppression
+date: 2026-12-15
 authors:
   - name: Vance Russell
     affiliations: 
@@ -42,7 +42,7 @@ Suppression to Stewardship is the third in a series of articles from the authors
 # Suppression
 Smokey Bear's campaign, “Only you can prevent forest fires,” was one of the most successful environmental public education campaigns in American history. It also helped embed a profoundly consequential misunderstanding of fire's ecological role in many Western landscapes. The Smokey era built upon nearly a century of fire suppression in fire-adapted forests, created a deep fire deficit, and caused death and destruction of communities, wildlife, and forests across the West. For instance, this summer saw the worst wildfire season on record in Oregon, with 2.1 million acres (~850,000 ha) burning in more than 1,813 fires [@opb]. It's hard to dig out, especially given the decline in funds for forest restoration and the near 30-50% loss in capacity in many federal agencies that manage the lands where forests and fires occur.
 
-Ecological thinning with prescribed fire is one solution, but reaching the needed scale is proving difficult. But allowing some forests to burn and others not, especially in wildland areas where communities are not threatened, will have to be part of the strategy. This message has been, and we've written about it before along with others [@good-fire; @confi-fire].
+Ecological thinning with prescribed fire is one solution, but reaching the needed scale is proving difficult. But allowing some forests to burn and others not, especially in wildland areas where communities are not threatened, will have to be part of the strategy. 
 
 A recent New York Times feature shows how to set up cameras in remote locations and then use AI for early fire detection [@branch]. A Napa fire official is quoted as saying the cameras are a game changer. Indeed, they are helping evaluate and spot wildfires, given the number of cameras set up across the state. But are they really helping mitigate fire, or is this tech still just treating the symptom rather than the cure?
 
@@ -110,7 +110,7 @@ The purpose of these activities is ultimately to restore the conditions under wh
 :::{important} Make fire to avoid fire 🔥
 :class: dropdown
 
-The following is excerpted from [good-fire]:
+The following is excerpted from @good-fire:
 
  Examining the 2014 Rim Fire is also instructive regarding the good fire vs. destructive fire dichotomy. Due to decades of fire suppression, the Rim Fire burned fast and furious in the Sierra Nevada's Stanislaus National Forest. However, when it approached the border of Yosemite National Park, where the park service has long practiced controlled burning and intentionally allowed less severe wildfires to burn, the fire dropped from the forest crown to the floor and did far less damage.
 
