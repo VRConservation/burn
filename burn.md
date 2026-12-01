@@ -14,7 +14,7 @@ authors:
       - Center for Force Majeure
 keywords: Wildfire, prescribed fire, suppression
 abstract: |
-  Recent fire history across the West is marked by high-intensity, damaging fires that have caused loss of human life, infrastructure, communities, and natural resources. Much of this stems from a century of fire suppression, exacerbated by human-induced climate change. However, fire suppression still seems to be a focused approach to combating wildfires, creating a circular cause-effect chain. Bringing fire back into the system is one approach; redirecting funding from suppression to forest and community restoration is another. Broader, systemic change is needed to shift from suppression to forest health. We offer the following solutions...
+  Getting from suppression to stewardship is the third in a three-part series exploring forest health and exploring our capacity to live in and steward fire-adapted landscapes. Recent fire history across the West is marked by high-intensity, damaging fires that have caused loss of human life, infrastructure, communities, and natural resources. Much of this stems from a century of fire suppression, exacerbated by human-induced climate change. However, fire suppression still seems to be a focused approach to combating wildfires, creating a circular cause-effect chain. Bringing fire back into the system is one approach; redirecting funding from suppression to forest and community restoration is another. Broader, systemic change is needed to shift culturally from suppression to forest health. Solutions can be nuanced; for example, suppression may be appropriate in urban areas to protect communities, but not in remote areas where firefighting costs are high. They also need to scale rapidly.
 kernelspec:
   name: python3
   display_name: Python 3
@@ -31,49 +31,51 @@ exports:
 :::{figure} rx.jpg
 :alt: prescribed fire
 :height: 400px
-image from wikipedia
+Image from Wikipedia.org
 :::
 
+# Background
+Suppression to Stewardship is the third in a series of articles from the authors about forest health in the Western United States. Part 1, [Forest Biomass Solutions](https://3point.xyz/biomass/), explored why active intervention to manage fire-adapted forests is necessary and how we manage its material consequences. Part 2, [Donut Hole as Landscape Resilience](https://3point.xyz/donut/) discussed where we intervene and how strategically placed treatments can influence the resilience of much larger landscapes. Part 3, Suppression to Stewardship, is about the ultimate goal of forest health and stewardship: recovering our capacity to live in and steward fire-adapted landscapes.
 
 > "Fire suppression is treating a forest health symptom that's never going away." 
 
-# Problem
-Smokey Bear's campaign, “Only you can prevent forest fires,” was one of the most successful environmental public education campaigns in American history. It also helped embed a profoundly consequential misunderstanding of the ecological role of fire in many Western landscapes. For instance, this summer saw the worst wifire season on record in Oregon burning 2.1 million acres (~850,000 ha) in more than 1,813 fires [@opb]. Before and after this, nearly a century of fire suppression in fire-adapted forests has created a deep fire deficit and caused death and destruction of communities, wildlife, and forests across the West. It's hard to see how to dig out, especially given the decline in funds for forest restoration and the near 30-50% loss in capacity in many federal agencies that manage the lands where forests and fires occur.
+# Suppression
+Smokey Bear's campaign, “Only you can prevent forest fires,” was one of the most successful environmental public education campaigns in American history. It also helped embed a profoundly consequential misunderstanding of fire's ecological role in many Western landscapes. The Smokey era built upon nearly a century of fire suppression in fire-adapted forests, created a deep fire deficit, and caused death and destruction of communities, wildlife, and forests across the West. For instance, this summer saw the worst wildfire season on record in Oregon, with 2.1 million acres (~850,000 ha) burning in more than 1,813 fires [@opb]. It's hard to dig out, especially given the decline in funds for forest restoration and the near 30-50% loss in capacity in many federal agencies that manage the lands where forests and fires occur.
 
-Ecological thinning with prescribed fire is one solution, but reaching the needed scale is proving difficult. But allowing some forests to burn and others not, especially in wildland areas where communities are not threatened, will have to be part of the strategy. This message has been, and we've written about it before along with others [@good-fire; @confi-fire]. **Josh, please insert citations here and, ideally, send me the citation in BibTeX format**.
+Ecological thinning with prescribed fire is one solution, but reaching the needed scale is proving difficult. But allowing some forests to burn and others not, especially in wildland areas where communities are not threatened, will have to be part of the strategy. This message has been, and we've written about it before along with others [@good-fire; @confi-fire].
 
-A recent New York Times feature shows how to set up cameras in remote locations and then use AI for early fire detection [@branch]. A Napa fire official is quoted as saying the cameras are a game changer. Indeed, they are helping evaluate and spot wildfires, given the number of cameras set up across the state. But are they really helping to mitigate fire, and is this tech really still just treating the symptom rather than the cure?
+A recent New York Times feature shows how to set up cameras in remote locations and then use AI for early fire detection [@branch]. A Napa fire official is quoted as saying the cameras are a game changer. Indeed, they are helping evaluate and spot wildfires, given the number of cameras set up across the state. But are they really helping mitigate fire, or is this tech still just treating the symptom rather than the cure?
 
-Despite early detection, many fires quickly grow out of control no matter how soon they are spotted, with more fires featuring pyrocumulonimbus clouds that no amount of firefighting can battle [@vaillant]. The Palisades and Eaton fires from 2025 were spotted early and that didn't help avert the disasters there. The author emphasizes, however, that cameras do the dirty work of spotting fires in remote areas or, as he puts it, '...places humans rarely venture.' But that begs the question: if humans rarely venture there, what's the point of early detection and fire management? Why not just let it burn? How is this tech a game changer when more firestorms burn anyway?
+Despite early detection, many fires quickly grow out of control no matter how soon they are spotted, with more fires featuring pyrocumulonimbus clouds that no amount of firefighting can battle [@vaillant]. The Palisades and Eaton fires in 2025 were spotted early, but that didn't help avert the disasters. The author emphasizes, however, that cameras do the dirty work of spotting fires in remote areas or, as he puts it, '...places humans rarely venture.' But that begs the question: if humans rarely venture there, what's the point of early detection and fire management? Why not just let it burn? How is this tech a game changer when more firestorms burn anyway?
 
 Underlying these examples is a decades-old culture of fire suppression, the main culprit. Suppression has massive amounts of funding. @stanford report that "...it is plausible that around 20% of nationwide federal wildland fire funding is spent in California. For context, California is home to approximately 7.4% of all federal land87 and about 11.7% of the United States population." Yet, CALFIRE suppression funds have nearly doubled over the past decade to almost $4 bn [@stanford].
 
-And despite the death and destruction in Southern California during the 2025 fires, homes are rebuilt in the same place and more funds are allocated to suppression. What are realistic solutions to address this intractable, large problem? 
+And despite the death and destruction in Southern California during the 2025 fires, homes are rebuilt in the same place, and more funds are allocated to suppression. What are realistic solutions to address this intractable, large problem? 
 
 # Suppression to Stewardship
 Before we can develop effective solutions, however, we need to understand why a management strategy that has contributed to the current crisis remains so deeply embedded in our institutions and public understanding of fire.
 
 ## The cultural legacy of Smokey Bear
-The extraordinary success of Smokey Bear was not simply that he persuaded generations of Americans to be careful with fire. The campaign attached the prevention of forest fires to deeply held feelings of safety, personal responsibility, and care for the natural world. Smokey was a benevolent figure, a representative of the forest itself asking us to protect it. Preventing fire became an expression of caring for the forest.
+Smokey Bear's extraordinary success wasn't simply that they persuaded generations of Americans to be careful with fire. The campaign tied forest fire prevention to deeply held feelings of safety, personal responsibility, and care for the natural world. Smokey was a benevolent figure, a representative of the forest itself asking us to protect it. Preventing fire became an expression of caring for the forest.
 
-The campaign's original purpose, preventing unwanted human-caused fires, remains legitimate. But its broader cultural legacy is more problematic. It helped establish an association between the absence of fire and the health of a forest, when in many Western forests the ecological relationship is almost exactly the opposite.
+The campaign's original purpose, preventing unwanted human-caused fires, remains legitimate. But its broader cultural legacy is more problematic. It helped establish an association between the absence of fire and forest health, when in many Western forests the ecological relationship is almost exactly the opposite.
 
-Consider how we respond to the sight of smoke rising from a forest. Our immediate reaction is likely to be one of concern. Yet that smoke could equally be evidence of people actively restoring the health of a watershed, renewing habitat, or reducing the likelihood of a future catastrophic fire. We have developed a cultural response to fire that makes little distinction between these fundamentally different processes.
+Consider how we respond to the sight of smoke rising from a forest. Our immediate reaction is likely to be one of concern. Yet that smoke could equally be evidence of people actively restoring a watershed's health, renewing habitat, or reducing the likelihood of a future catastrophic fire. We have developed a cultural response to fire that makes little distinction between these fundamentally different processes.
 
-The power of the Smokey Bear metaphor suggests something about the nature of the challenge ahead. How do we begin to attach those same feelings of safety, responsibility, and ecological care to good fire? Can the tending of a forest through fire become as recognizable an expression of caring for it as preventing an unwanted ignition?
-
-:::{important} Make fire to avoid fire
-:class: dropdown
-
-Explanation of the importance of prescribed fire as good fire. Needs to be fleshed out/bulleted
-
-Fire retrun interval departure, a measure of forests burning too frequently or not frequently enough, show a slight decrease from 2017-2025, e.g., burn frequencies are not frequent enough, in the areas dominated by conifer, hardwood, and mixed conifer-hardwood vegetations across California [@frap25].
-:::
+The power of the Smokey Bear metaphor suggests something about the nature of the challenge ahead. How do we begin to attach those same feelings of safety, responsibility, and ecological care to good fire? Can tending a forest through fire become as recognizable an expression of care as preventing an unwanted ignition?
 
 ## The suppression paradox
-The conceptual failure underlying suppression-first is that it treats fire as an external threat to landscapes whose ecological functioning evolved through its regular presence. In forests adapted to frequent fire, successful suppression in the short term can actively undermine resilience in the long term.
+The conceptual failure underlying suppression-first is that it treats fire as an external threat to landscapes whose ecological functioning evolved through its regular presence. In forests adapted to frequent fire, short-term suppression can undermine long-term resilience.
 
 When we exclude fire from these forests, fuels accumulate, tree densities increase, and competition for water and nutrients intensifies. The resulting forests are increasingly vulnerable to drought, disease, and high-severity fire. When fire does eventually occur, it can be more difficult and expensive to suppress, reinforcing the perceived need for greater suppression capacity.
+
+::: {warning} Cultural Change
+:class: dropdown
+
+Bobcat Ranch, west of Winters, is one of the most frequently burned locations in California. Located along Highway 128, it sees heavy traffic and visitors, and its southern flank sits in a canyon that funnels wind and is ripe for human ignitions. The first spring Vance Russell managed the ranch for Audubon California, an ignition from 128 started the year's first fire in the region. In a steep canyon backing Putah Creek with sensitive riparian habitat, fire crews rapidly bulldozed up the creek to create fire lines. The wanton destruction was devastating and entirely unnecessary given both sides of the canyon had strong firebreaks with well-established gravel roads. 
+
+To avoid similar incidents in the future, Vance met with neighbors and the local Battalion Chief to draw up an ingress/egress plan using existing roads and avoiding bulldozer work on the working conservation ranch. When new fires came, any firefighters on scene, whether from the local fire department or CAL FIRE, all had maps of the ranch and areas to defend against fire moving towards home and barns.
+:::
 
 We have created a management system that, through its own operation, helps produce the conditions that make its continued application increasingly necessary.
 
@@ -83,20 +85,18 @@ This asymmetry makes it difficult to redirect resources toward the work that cou
 
 Technological innovation can reinforce this pattern. The development of AI-assisted fire detection, discussed above, is potentially enormously valuable. But its ecological value depends on what we do with the information it provides. Early detection could help us monitor fires in remote landscapes, evaluate their behavior against changing weather conditions, and determine where and when intervention is necessary. It could increase our capacity to manage fire rather than simply extinguish it.
 
-If every detected ignition is treated as a threat, however, increasingly sophisticated technology may simply make us more efficient at perpetuating a management strategy that has contributed to the problem.
-
-Suppression remains an essential capability. The failure was allowing it to become the governing principle of our relationship with fire.
+If every detected ignition is treated as a threat, however, increasingly sophisticated technology may simply make us more efficient at perpetuating a management strategy that has contributed to the problem. Suppression remains an essential capability. The failure was allowing it to become the governing principle of our relationship with fire.
 
 ## Cultural fire and tending
 For thousands of years, Indigenous peoples across what is now California developed sophisticated practices of fire stewardship adapted to the particular landscapes in which they lived. The frequency, timing, intensity, and location of burning reflected accumulated knowledge of the relationships between fire, vegetation, water, wildlife, and human communities.
 
 Cultural burning served many purposes. Fire was used to encourage acorn production, regenerate plants used in basketry, maintain open meadows and wildlife habitat, and manage the vegetation that influences the movement and availability of water. These practices helped create and maintain heterogeneous landscapes in which fire could frequently move through the understory without destroying the forest canopy.
 
-Reducing the likelihood of destructive wildfire was one consequence of a much broader practice of tending the land.
+Reducing the likelihood of destructive wildfire was one consequence of a much broader practice of tending the land [@anderson].
 
 This distinction is important because cultural burning is often incorporated into contemporary forest management primarily as another form of fuel reduction. In doing so, we risk overlooking the larger ecological understanding that makes it so valuable. The purpose of cultural fire extends beyond managing the behavior of future fires to sustaining the relationships that allow a landscape and its inhabitants to thrive.
 
-The prohibition of Indigenous burning interrupted an ongoing process of ecological stewardship. At the same time, dispossession and restrictions on access to ancestral lands undermined the ability of Indigenous communities to maintain and transmit the knowledge that sustained those practices. The ecological and cultural consequences of these policies cannot be separated.
+The prohibition of Indigenous burning that began in the 19th century interrupted an ongoing process of ecological stewardship. At the same time, dispossession and restrictions on access to ancestral lands undermined the ability of Indigenous communities to maintain and transmit the knowledge that sustained those practices. The ecological and cultural consequences of these policies cannot be separated.
 
 Restoring cultural fire therefore involves more than expanding the number of acres burned. It requires restoring the capacity of Indigenous communities to exercise their knowledge and authority over the stewardship of their ancestral landscapes. Co-management, access to land, and the intergenerational transmission of knowledge are integral to that process.
 
@@ -105,7 +105,19 @@ Central to the approach to forest management developed at the Sagehen Creek Fore
 
 This formulation helps clarify the relationship between the different interventions we have discussed in our previous articles. Ecological thinning is often necessary because the accumulation of fuels and changes in forest structure have made the immediate reintroduction of fire difficult or dangerous. Biomass utilization addresses the material consequences of those treatments. Strategically placed interventions can influence fire behavior across much larger landscapes.
 
-The purpose of these activities is ultimately to restore the conditions under which good fire can return. In many historically frequent-fire forests, mechanical treatment is best understood as a transitional intervention, enabling prescribed fire, cultural burning, and appropriately managed naturally occurring fires to resume their ecological roles.
+The purpose of these activities is ultimately to restore the conditions under which good fire can return. In many historically frequent-fire forests, mechanical treatment is best understood as a transitional intervention, enabling prescribed fire, cultural burning, and appropriately managed naturally occurring fires to resume their ecological roles. The recent [@frap25] assessment wildfire chapter showed that Northern California conifer and hardwood forests did not burn frequently enough, whereas Southern California, dominated by chaparral, burned too frequently. 
+
+:::{important} Make fire to avoid fire 🔥
+:class: dropdown
+
+The following is excerpted from [good-fire]:
+
+ Examining the 2014 Rim Fire is also instructive regarding the good fire vs. destructive fire dichotomy. Due to decades of fire suppression, the Rim Fire burned fast and furious in the Sierra Nevada's Stanislaus National Forest. However, when it approached the border of Yosemite National Park, where the park service has long practiced controlled burning and intentionally allowed less severe wildfires to burn, the fire dropped from the forest crown to the floor and did far less damage.
+
+It was uncommon to let wildfires burn for many years—only 0.4% of all ignitions in the United States between 1998 and 2008 were allowed to burn without intervention. Yet in the early part of the 20th century, about 40-200,000 km<sup>2 burned annually in the US, with about ~15,500 km<sup>2 of that area in California [@struzik]. That is about double the area from high burn years. In 2018, a Sierra National Forest district ranger let the Lions Fire burn because it was located away from community infrastructure. While the fire eventually had to be suppressed due to high winds, letting it burn longer without control lowered the risk of a more severe fire in the future. 
+
+By removing small trees in the WUI and fire-prone areas followed by prescribed fire, wildfire threats could be reduced, and the area treated could be increased at a lower long-term cost.
+:::
 
 The distinction has important implications for how we measure success. Acres mechanically treated and acres burned are useful measures of activity, but they tell us relatively little on their own about whether we are restoring ecological function. A more meaningful measure of success would be the extent to which landscapes become capable of accommodating fire without experiencing widespread ecological damage or unacceptable risks to communities.
 
