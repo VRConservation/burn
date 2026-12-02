@@ -2,8 +2,8 @@
 title: Suppression to Stewardship
 subject: Wildfire
 subtitle: Smokey the Bear and solutions to wildfire
-short_title: Burn vs. Supression
-date:
+short_title: Burn vs. Suppression
+date: 2026-12-15
 authors:
   - name: Vance Russell
     affiliations: 
@@ -42,7 +42,7 @@ Suppression to Stewardship is the third in a series of articles from the authors
 # Suppression
 Smokey Bear's campaign, “Only you can prevent forest fires,” was one of the most successful environmental public education campaigns in American history. It also helped embed a profoundly consequential misunderstanding of fire's ecological role in many Western landscapes. The Smokey era built upon nearly a century of fire suppression in fire-adapted forests, created a deep fire deficit, and caused death and destruction of communities, wildlife, and forests across the West. For instance, this summer saw the worst wildfire season on record in Oregon, with 2.1 million acres (~850,000 ha) burning in more than 1,813 fires [@opb]. It's hard to dig out, especially given the decline in funds for forest restoration and the near 30-50% loss in capacity in many federal agencies that manage the lands where forests and fires occur.
 
-Ecological thinning with prescribed fire is one solution, but reaching the needed scale is proving difficult. But allowing some forests to burn and others not, especially in wildland areas where communities are not threatened, will have to be part of the strategy. This message has been, and we've written about it before along with others [@good-fire; @confi-fire].
+Ecological thinning with prescribed fire is one solution, but reaching the needed scale is proving difficult. But allowing some forests to burn and others not, especially in wildland areas where communities are not threatened, will have to be part of the strategy. 
 
 A recent New York Times feature shows how to set up cameras in remote locations and then use AI for early fire detection [@branch]. A Napa fire official is quoted as saying the cameras are a game changer. Indeed, they are helping evaluate and spot wildfires, given the number of cameras set up across the state. But are they really helping mitigate fire, or is this tech still just treating the symptom rather than the cure?
 
@@ -110,7 +110,7 @@ The purpose of these activities is ultimately to restore the conditions under wh
 :::{important} Make fire to avoid fire 🔥
 :class: dropdown
 
-The following is excerpted from [good-fire]:
+The following is excerpted from @good-fire:
 
  Examining the 2014 Rim Fire is also instructive regarding the good fire vs. destructive fire dichotomy. Due to decades of fire suppression, the Rim Fire burned fast and furious in the Sierra Nevada's Stanislaus National Forest. However, when it approached the border of Yosemite National Park, where the park service has long practiced controlled burning and intentionally allowed less severe wildfires to burn, the fire dropped from the forest crown to the floor and did far less damage.
 
@@ -137,7 +137,8 @@ Overall, we advocate for creating layered resilience as a descending staircase w
 1. **Nuanced suppresssion**. Suppression needs nuance: quick suppression in the WUI and urban areas, especially during extreme weather events, while allowing other fires to burn that do not threaten communities or vulnerable WUI regions.
 2. **Prescribed fire and good fire**. Wildfire escape is rare; one study found a 0.16% chance of escape across the United States [@escape]. However, even small escapes can create large wildfires and certainly fan the flames of fear regarding fire, regardless [@li]. Some escaped prescribed fires will have benefits. An infamous escaped fire at Caples Lake before the 2021 Caldor Fire in the Eldorado National Forest diverted the fast-moving fire from South Lake Tahoe and the Tahoe's Western shore, where it would have caused significant damage to communities and property. **needs cite**.
 3. **Protecting sensitive groups**. If even prescribed fire increases mortality, let's find ways to reduce smoke exposure and impact. The good thing about prescribed fire is that you can release smoke where and when you want, unlike wildfires. Early warnings for sensitive groups to avoid smoke exposure, incentives for air filters or even temporary housing elsewhere during burns could pay off for both implementing fires and public health.
-5. **Cultural fire**. Tribal nations lived with fire for thousands of years; it's time to put more control of fire back in their hands and co-manage the approach. New efforts are doing this **examples**, but more is needed, and sharing agency control over resource management and suppression must happen faster.
+4. **Cultural fire**. Tribal nations have lived with fire for thousands of years; it's time to put more control of fire back in their hands and co-manage the approach. New efforts are attempting to incorporate this into fire management. For instance the recent signing of California Senate Bill 310 (2024), recognizes the importance of tribal land management practices. The Bill allows air districts to work with federally recognized California tribes to ease permitting restrictions to implement cultural burns. An agreement signed in November 2026 between the Yurok Tribe and the Natural Resources Agency helped to implement cultural burns on the North Coast.
+5. **Federal Agency Unification**. There are proposals to transfer the entire USDA Forest Service from Agriculture to Interior. This would unite the largest federal land management agencies, making firefighting across jurisdictions much easier, especially for the large areas of public lands in the Western United States. See this [post](https://lnkd.in/p/eB9FN5FD) for details and briefing points.
 
 # Scaling
 The scale of the transition ahead requires more than additional funding, personnel, and technical capacity. It requires a change in how we understand our relationship with fire. Smokey Bear demonstrated the extraordinary power of a shared cultural understanding to influence behavior across generations. We need to develop an equally compelling understanding of good fire, one that connects the tending of our forests with the safety of our communities and the long-term health of the landscapes we inhabit.
