@@ -14,7 +14,7 @@ authors:
       - Center for Force Majeure
 keywords: Wildfire, prescribed fire, suppression
 abstract: |
-  Getting from suppression to stewardship is the third in a three-part series exploring forest health and exploring our capacity to live in and steward fire-adapted landscapes. Recent fire history across the West is marked by high-intensity, damaging fires that have caused loss of human life, infrastructure, communities, and natural resources. Much of this stems from a century of fire suppression, exacerbated by human-induced climate change. However, fire suppression still seems to be a focused approach to combating wildfires, creating a circular cause-effect chain. Bringing fire back into the system is one approach; redirecting funding from suppression to forest and community restoration is another. Broader, systemic change is needed to shift culturally from suppression to forest health. Solutions can be nuanced; for example, suppression may be appropriate in urban areas to protect communities, but not in remote areas where firefighting costs are high. They also need to scale rapidly.
+  Suppression to Stewardship is the third in a three-part series exploring forest health and our capacity to live in and steward fire-adapted landscapes. Recent fire history across the Western United States is marked by high-intensity, damaging fires that have caused loss of human life, infrastructure, communities, and natural resources. In many fire-adapted forests, these conditions are the consequence of a long history of fire exclusion, beginning with the disruption of Indigenous stewardship and continuing through more than a century of systematic wildfire suppression, now exacerbated by human-induced climate change. Suppression remains the dominant institutional response to wildfire, creating a circular cause-and-effect relationship in which the exclusion of fire contributes to conditions that make subsequent fires more difficult to manage. Breaking this cycle requires bringing good fire back into the landscape, redirecting investment toward forest and community resilience, and recovering the capacity to steward fire-adapted ecosystems. Suppression remains essential, particularly where fires threaten communities and infrastructure. But moving from suppression to stewardship requires a geographically differentiated approach to fire management, renewed Indigenous stewardship, changes in how we organize and finance fire resilience, and a fundamental shift in our cultural understanding of fire.
 kernelspec:
   name: python3
   display_name: Python 3
@@ -35,7 +35,13 @@ Image from Wikipedia.org
 :::
 
 # Background
-Suppression to Stewardship is the third in a series of articles from the authors about forest health in the Western United States. Part 1, [Forest Biomass Solutions](https://3point.xyz/biomass/), explored why active intervention to manage fire-adapted forests is necessary and how we manage its material consequences. Part 2, [Donut Hole as Landscape Resilience](https://3point.xyz/donut/) discussed where we intervene and how strategically placed treatments can influence the resilience of much larger landscapes. Part 3, Suppression to Stewardship, is about the ultimate goal of forest health and stewardship: recovering our capacity to live in and steward fire-adapted landscapes.
+*Suppression to Stewardship* is the third in a series of articles about forest health in the Western United States.
+
+Part 1, [Forest Biomass Solutions](https://3point.xyz/biomass/), explored why active intervention to manage fire-adapted forests is necessary and how we manage its material consequences.
+
+Part 2, [Donut Hole as Landscape Resilience](https://3point.xyz/donut), discussed where we intervene and how strategically placed treatments can influence the resilience of much larger landscapes.
+
+Part 3, *Suppression to Stewardship*, is about the ultimate purpose of these interventions: recovering our capacity to live in and steward fire-adapted landscapes.https://www.nytimes.com/2026/10/12/opinion/wildfires-firefighters-climate-change.html
 
 > "Fire suppression is treating a forest health symptom that's never going away." 
 
