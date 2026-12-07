@@ -18,14 +18,14 @@ abstract: |
 kernelspec:
   name: python3
   display_name: Python 3
-exports:
-  - format: docx
-    template: curvenote
-    output: burn.docx
-    article_type: Report
-  - format: typst
-    template: lapreprint-typst
-    output: burn.pdf     
+# exports:
+#   - format: docx
+#     template: curvenote
+#     output: burn.docx
+#     article_type: Report
+#   - format: typst
+#     template: lapreprint-typst
+#     output: burn.pdf     
 ---
 
 :::{figure} rx.jpg
