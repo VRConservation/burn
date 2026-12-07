@@ -14,7 +14,7 @@ authors:
       - Center for Force Majeure
 keywords: Wildfire, prescribed fire, suppression
 abstract: |
-  Suppression to Stewardship is the third in a three-part series exploring forest health and our capacity to live in and steward fire-adapted landscapes. Recent fire history across the Western United States is marked by high-intensity, damaging fires that have caused loss of human life, infrastructure, communities, and natural resources. In many fire-adapted forests, these conditions are the consequence of a long history of fire exclusion, beginning with the disruption of Indigenous stewardship and continuing through more than a century of systematic wildfire suppression, now exacerbated by human-induced climate change. Suppression remains the dominant institutional response to wildfire, creating a circular cause-and-effect relationship in which the exclusion of fire contributes to conditions that make subsequent fires more difficult to manage. Breaking this cycle requires bringing good fire back into the landscape, redirecting investment toward forest and community resilience, and recovering the capacity to steward fire-adapted ecosystems. Suppression remains essential, particularly where fires threaten communities and infrastructure. But moving from suppression to stewardship requires a geographically differentiated approach to fire management, renewed Indigenous stewardship, changes in how we organize and finance fire resilience, and a fundamental shift in our cultural understanding of fire.
+  Recent fire history across the Western United States is marked by high-intensity, damaging fires that have caused loss of human life, infrastructure, communities, and natural resources. In many fire-adapted forests, these conditions are the consequence of a long history of fire exclusion, beginning with the disruption of Indigenous stewardship and continuing through more than a century of systematic wildfire suppression, now exacerbated by human-induced climate change. Suppression remains the dominant institutional response to wildfire, creating a circular cause-and-effect relationship in which the exclusion of fire contributes to conditions that make subsequent fires more difficult to manage. Breaking this cycle requires bringing good fire back into the landscape, redirecting investment toward forest and community resilience, and recovering the capacity to steward fire-adapted ecosystems. Suppression remains essential, particularly where fires threaten communities and infrastructure. But moving from suppression to stewardship requires a geographically differentiated approach to fire management, renewed Indigenous stewardship, changes in how we organize and finance fire resilience, and a fundamental shift in our cultural understanding of fire.
 kernelspec:
   name: python3
   display_name: Python 3
@@ -48,33 +48,20 @@ Smokey Bear's campaign, “Only you can prevent forest fires,” was one of the 
 
 The history of fire exclusion in the West, however, considerably predates Smokey Bear and the establishment of federal forest management agencies. In California, the suppression of Indigenous burning began during the Spanish mission era. One of the earliest formal prohibitions on Indigenous burning is generally attributed to Spanish Governor José Joaquín de Arrillaga in 1792. Cultural burning was prohibited and severely punished. Under American occupation, the violent suppression of Indigenous stewardship intensified through dispossession, forced removal, and further prohibitions on cultural burning. Similar histories of colonial intervention occurred elsewhere in the Southwest, although their chronology and consequences varied considerably.
 
-By the time systematic wildfire suppression became an organizing principle of American forest management in the twentieth century, many landscapes had already experienced generations of disruption to their historical fire regimes.
+By the time systematic wildfire suppression became an organizing principle of American forest management in the twentieth century, many landscapes had already experienced generations of disruption to their historical fire regimes.The Smokey Bear era reinforced these earlier practices. In many historically frequent-fire forests, the resulting fire deficit contributed to the conditions under which increasingly destructive wildfires now occur. Climate change has aggravated these conditions. Higher temperatures, prolonged drought, and increasingly extreme fire weather are making the consequences of fire exclusion more difficult to address. Recent wildfire seasons across the West have demonstrated the scale of the problem. In Oregon, for instance, approximately 2.1 million acres (850,000 ha) burned in more than 1,813 fires during the 2026 season [oconnell2026].
 
-The Smokey Bear era reinforced these earlier practices. In many historically frequent-fire forests, the resulting fire deficit contributed to the conditions under which increasingly destructive wildfires now occur.
-
-Climate change has aggravated these conditions. Higher temperatures, prolonged drought, and increasingly extreme fire weather are making the consequences of fire exclusion more difficult to address. Recent wildfire seasons across the West have demonstrated the scale of the problem. In Oregon, for instance, approximately 2.1 million acres (850,000 ha) burned in more than 1,813 fires during the 2026 season [oconnell2026].
-
-It is hard to dig out, particularly given declining funding for forest restoration and the loss of institutional capacity in many of the federal agencies responsible for managing these landscapes.
-
-Ecological thinning followed by prescribed fire is one solution, but reaching the necessary scale is proving difficult. Allowing appropriate fires to burn, particularly in wildland areas where communities are not threatened, will also have to be part of the strategy.
+It is hard to dig out, particularly given declining funding for forest restoration and the loss of institutional capacity in many of the federal agencies responsible for managing these landscapes. Ecological thinning followed by prescribed fire is one solution, but reaching the necessary scale is proving difficult. Allowing appropriate fires to burn, particularly in wildland areas where communities are not threatened, will also have to be part of the strategy.
 
 A recent New York Times feature describes the deployment of cameras in remote locations and the use of AI for early fire detection [@branch2026]. A Napa fire official is quoted as describing the cameras as a game changer. Indeed, these technologies are improving our capacity to detect fires and evaluate their behavior.
 
 But what are we using this information to accomplish?
 
-Despite early detection, fires can quickly grow beyond our capacity to control them, particularly under extreme weather conditions. Increasingly destructive firestorms can generate atmospheric conditions that severely limit the effectiveness of conventional firefighting [@vaillant2026]. The Palisades and Eaton fires in 2025 were detected early, but that did not prevent the resulting disasters.
+Despite early detection, fires can quickly grow beyond our capacity to control them, particularly under extreme weather conditions. Increasingly destructive firestorms can generate atmospheric conditions that severely limit the effectiveness of conventional firefighting [@vaillant2026]. The Palisades and Eaton fires in 2025 were detected early, but that did not prevent the resulting disasters. The New York Times article emphasizes the value of cameras in detecting fires in remote areas, places where humans rarely venture. In some of these landscapes, however, the most ecologically appropriate response to an ignition may be to monitor and manage the fire rather than immediately extinguish it. The question is whether these new technologies will enable us to develop a more nuanced approach to fire management or simply reinforce the existing culture of suppression.
 
-The New York Times article emphasizes the value of cameras in detecting fires in remote areas, places where humans rarely venture. In some of these landscapes, however, the most ecologically appropriate response to an ignition may be to monitor and manage the fire rather than immediately extinguish it.
-
-The question is whether these new technologies will enable us to develop a more nuanced approach to fire management or simply reinforce the existing culture of suppression.
-
-That culture is supported by substantial institutional and financial commitments. @ahumada2026 estimate that approximately 20% of nationwide federal wildland fire funding may be spent in California, which contains approximately 7.4% of federal land and 11.7% of the United States population. The same report documents substantial growth in CAL FIRE expenditure over the past decade.
-
-Despite these investments, destructive wildfires continue to threaten communities, while rebuilding in fire-prone areas can recreate many of the conditions that contributed to the original losses.
-
-Before we can develop effective solutions, however, we need to understand why a management strategy that has contributed to the current crisis remains so deeply embedded in our institutions and public understanding of fire.
+That culture is supported by substantial institutional and financial commitments. @ahumada2026 estimate that approximately 20% of nationwide federal wildland fire funding may be spent in California, which contains approximately 7.4% of federal land and 11.7% of the United States population. The same report documents substantial growth in CAL FIRE expenditure over the past decade. Despite these investments, destructive wildfires continue to threaten communities, while rebuilding in fire-prone areas can recreate many of the conditions that contributed to the original losses.
 
 # Suppression to Stewardship
+Before we can develop effective solutions, however, we need to understand why a management strategy that has contributed to the current crisis remains so deeply embedded in our institutions and public understanding of fire.
 
 ## 1. Smokey's legacy
 Smokey Bear's extraordinary success was not simply that the campaign persuaded generations of Americans to be careful with fire. It tied forest fire prevention to deeply held feelings of safety, personal responsibility, and care for the natural world. Smokey was a benevolent figure, a representative of the forest itself asking us to protect it. Preventing fire became an expression of caring for the forest.
@@ -100,10 +87,10 @@ Institutional accountability shows a corresponding asymmetry. A prescribed fire 
 
 These institutional disadvantages of prevention are not unique to wildfire management. They are part of a broader problem in how we organize, evaluate, and reward public investment [@harrison2026c].
 
-::: {warning} Cultural Change at Bobcat Ranch
+::: {important} Cultural Change at Bobcat Ranch
 :class: dropdown
 
-Bobcat Ranch, west of Winters, experiences frequent wildfires. Located along Highway 128, it sees heavy traffic and visitors, and its southern flank sits in a canyon that funnels wind and is vulnerable to human-caused ignitions.
+Audubon Bobcat Ranch, west of Winters, experiences frequent wildfires. Located along Highway 128, it sees heavy traffic and visitors, and its southern flank sits in a canyon that funnels wind and is vulnerable to human-caused ignitions.
 
 The first spring Vance Russell managed the ranch for Audubon California, an ignition from Highway 128 started the year's first fire. In a steep canyon backing Putah Creek with sensitive riparian habitat, fire crews rapidly bulldozed up the creek to create fire lines. The resulting destruction was devastating and, in Russell's assessment, unnecessary, since both sides of the canyon had strong firebreaks with well-established gravel roads.
 
@@ -166,7 +153,7 @@ The purpose of these activities is ultimately to restore the conditions under wh
 
 The recent California forests and rangelands assessment [@frap2026] illustrates the importance of geographical differentiation. Many Northern California conifer and hardwood forests have experienced a deficit of fire, whereas parts of Southern California dominated by chaparral have experienced excessive fire frequency.
 
-::: {warning} Make fire to avoid fire
+::: {hint} Make fire to avoid fire
 :class: dropdown
 
 Adapted from @russell2024
@@ -239,6 +226,7 @@ Fire does not recognize administrative boundaries. The division of responsibilit
 The institutional incentives that favor suppression will remain difficult to overcome as long as funding and performance measures are organized primarily around emergency response. Developing longer-term funding mechanisms for forest restoration, recurring prescribed and cultural fire, and community resilience would enable land managers to undertake the sustained work that fire-adapted landscapes require. Performance measures should increasingly reflect ecological outcomes and reductions in vulnerability rather than simply the volume of activity undertaken. This is particularly important when assessing the value of strategically placed landscape treatments. As we discussed in *Donut Hole as Landscape Resilience*, an intervention's benefits may extend well beyond the acreage directly treated. Developing the capacity to assess those wider benefits could help inform where we invest limited restoration resources and how we evaluate their effectiveness.
 
 # Scaling
+Scaling to get to forest health with reduced wildfire risk across the Western United States requires funding, regulatory reform, capacity, and multi-jurisdictional coordination [@fba]. Getting beyond the 'pilot and pray' approach and applying successful approaches to broach trial-and-error projects is critical to this effort [@salafsky].
 
 ## 1. Scale of the undertaking
 In August 2020, California and the US Forest Service entered into a Shared Stewardship Agreement establishing a combined goal of treating one million acres of forest and wildland annually. California's 2021 Wildfire and Forest Resilience Action Plan established targets of 500,000 acres of US Forest Service land and 500,000 acres of nonfederal land annually by 2025. The scale of the restoration challenge is considerably larger. A 2025 analysis by American Forests identified approximately 11.2 million acres of California forestland in need of resilience treatments in areas of high or very high wildfire hazard potential.
